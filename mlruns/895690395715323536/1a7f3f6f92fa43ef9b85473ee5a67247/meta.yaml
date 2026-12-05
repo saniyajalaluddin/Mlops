@@ -1,0 +1,14 @@
+artifact_uri: file:C:/Users/saniya/OneDrive/Desktop/ML/mlruns/895690395715323536/1a7f3f6f92fa43ef9b85473ee5a67247/artifacts
+end_time: 1796446572752
+entry_point_name: ''
+experiment_id: '895690395715323536'
+lifecycle_stage: active
+run_id: 1a7f3f6f92fa43ef9b85473ee5a67247
+run_name: logreg_C=1.0
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1796446564545
+status: 3
+tags: []
+user_id: saniya

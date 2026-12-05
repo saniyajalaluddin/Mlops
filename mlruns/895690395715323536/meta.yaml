@@ -1,0 +1,9 @@
+artifact_location: file:C:/Users/saniya/OneDrive/Desktop/ML/mlruns/895690395715323536
+creation_time: 1796446563657
+effective_trace_archival_retention: null
+experiment_id: '895690395715323536'
+last_update_time: 1796446563657
+lifecycle_stage: active
+name: exp2-logistic-regression
+trace_location: null
+workspace: default

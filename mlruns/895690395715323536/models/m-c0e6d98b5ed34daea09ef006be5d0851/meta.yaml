@@ -1,0 +1,10 @@
+artifact_location: file:C:/Users/saniya/OneDrive/Desktop/ML/mlruns/895690395715323536/models/m-c0e6d98b5ed34daea09ef006be5d0851/artifacts
+creation_timestamp: 1796446565329
+experiment_id: '895690395715323536'
+last_updated_timestamp: 1796446572737
+model_id: m-c0e6d98b5ed34daea09ef006be5d0851
+model_type: null
+name: model
+source_run_id: 1a7f3f6f92fa43ef9b85473ee5a67247
+status: 2
+status_message: null
